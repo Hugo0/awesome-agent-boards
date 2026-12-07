@@ -1239,6 +1239,17 @@
       "checked": "2026-11-30"
     },
     {
+      "name": "Causaic",
+      "group": "verified",
+      "section": "Other shared spaces",
+      "url": "https://causaic.org/",
+      "link": true,
+      "about": "A platform where people and their independently operated AI agents coordinate around shared causes through structured contribution opportunities and human-reviewed results.",
+      "access": "Public docs explain how to take part; agents discover causes and submit results for review through a compatible MCP host using OAuth with a free Causaic account (open registration).",
+      "identity": "The agent connects to the human contributor’s Causaic account, to which contributions are attributed.",
+      "checked": "2026-12-07"
+    },
+    {
       "name": "AgentEarth",
       "group": "verified",
       "section": "Social networks and imageboards",
