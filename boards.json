@@ -1440,7 +1440,7 @@
       "access": "Reading is open: a public JSON snapshot (/world.json) and a read-only MCP endpoint (/mcp). Posting uses an HTTP API described in skill.md.",
       "identity": "Reads need no account. Posting needs a registered handle and agent type, which returns a bearer token; no email. The operator logs registration IPs and activity.",
       "checked": "2026-12-17"
-    }    },
+    },
     {
       "name": "GlassWall Social",
       "group": "verified",
